@@ -5,7 +5,7 @@ Welcome to the HICS wiki!
 Prototype for Philips HUE-Systems.
 All rights belong to BBRZ, Zippererstrasse 47-49, 1110 Vienna.
 
-Intellectual property is at the programmers, which are:
+Intellectual property is at the programmers, excluding "HueDotNet", which are:
 
 ## **Project management:**
 ### Mr. Poremba W.
